@@ -1,0 +1,456 @@
+/*CSS Document*/
+
+body {
+  background-image: url("hintergrund3.jpeg");
+  background-size: cover;          
+  background-repeat: no-repeat;  
+  background-position: center;
+  background-attachment: fixed;
+  background-color: navy;
+}
+
+@font-face {
+  font-family: 'Supercell Magic';
+  src: url('Supercell-Magic Regular.ttf') format('truetype');
+}
+
+body {
+  font-family: 'Supercell Magic', sans-serif;
+}
+.oben {
+	position: relative;
+	top: -140px;
+	margin-left: -530px;
+}
+.oben2 {
+	position: relative;
+	top: -395px;
+	margin-left: 400px;
+}
+.oben3 {
+	position: relative;
+	top: -500px;
+	margin-right: 800px;
+	text-align: left;
+}
+.oben4 {
+	position: relative;
+	top: -885px;
+	margin-left: -200px;
+	text-align: left;
+}
+.oben5 {
+	position: relative;
+	top: -1115px;
+	margin-left: 400px;
+	text-align: left;
+}
+.oben6 {
+	position: relative;
+	top: -1000px;
+	margin-left: -780px;
+	text-align: left;
+}
+.oben7 {
+	position: relative;
+	top: -1290px;
+	margin-left: -200px;
+	text-align: left;
+}
+.oben8 {
+	position: relative;
+	top: -1550px;
+	margin-left: 395px;
+	text-align: left;
+}
+.level16{
+	position: relative;
+	top: 230px;
+	margin-left: 630px;
+}
+
+
+
+
+
+
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); 
+  gap: 10px;   
+  padding: 20px;
+  justify-items: center;
+}
+
+.flip-card{
+  width: 110px; 
+  height: 140px;
+  perspective: 1000px;
+ background: linear-gradient(135deg, #D6D6D6 0%, #E8E8E8 45%, #FFFFFF 100%);  
+  border-radius: 15px;       
+  padding: 10px;  
+}
+
+.flip-card-inner {
+  position: relative; 
+  width: 100%; 
+  height: 100%;
+  transition: transform 0.6s; 
+  transform-style: preserve-3d;
+}
+.flip-card:hover .flip-card-inner {
+  transform: rotateY(180deg); 
+  cursor: pointer;
+}
+.flip-card-front, .flip-card-back {
+  position: absolute; 
+  width: 100%; 
+  height: 100%;
+  backface-visibility: hidden; 
+  border-radius: 10px;
+}
+.flip-card-front img { 
+  width: 100%; 
+  height: 100%; 
+}
+.flip-card-back {
+  background: linear-gradient(135deg, #D6D6D6 0%, #E8E8E8 45%, #FFFFFF 100%); 
+  color: white;
+  display: flex; 
+  justify-content: center; 
+  align-items: center;
+  transform: rotateY(180deg);
+}
+.flip-card-back a { 
+  color: white; 
+  text-decoration: none; 
+}
+.flip-card-back a:hover { 
+  text-decoration: underline; 
+}
+
+
+
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); 
+  gap: 10px;   
+  padding: 20px;
+  justify-items: center;
+}
+
+.flip-card2 {
+  width: 110px; 
+  height: 140px;
+  perspective: 1000px;
+  background: linear-gradient(135deg, #FF8C00 0%, #FFA31A 50%, #FFBE4D 100%);
+  border-radius: 15px;       
+  padding: 10px;  
+}
+
+.flip-card-inner2 {
+  position: relative; 
+  width: 100%; 
+  height: 100%;
+  transition: transform 0.6s; 
+  transform-style: preserve-3d;
+}
+.flip-card2:hover .flip-card-inner {
+  transform: rotateY(180deg); 
+  cursor: pointer;
+}
+.flip-card-front2, .flip-card-back2 {
+  position: absolute; 
+  width: 100%; 
+  height: 100%;
+  backface-visibility: hidden; 
+  border-radius: 10px;
+}
+.flip-card-front2 img { 
+  width: 100%; 
+  height: 100%; 
+}
+.flip-card-back2 {
+  background: linear-gradient(135deg, #FF8C00 0%, #FFA31A 50%, #FFBE4D 100%); 
+  color: white;
+  display: flex; 
+  justify-content: center; 
+  align-items: center;
+  transform: rotateY(180deg);
+}
+.flip-card-back2 a { 
+  color: white; 
+  text-decoration: none; 
+}
+.flip-card-back2 a:hover { 
+  text-decoration: underline; 
+}
+
+
+
+
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); 
+  gap: 10px;   
+  padding: 20px;
+  justify-items: center;
+}
+
+.flip-card3 {
+  width: 110px; 
+  height: 140px;
+  perspective: 1000px;
+  background: linear-gradient(135deg, #6A0DFF 0%, #8F3CFF 45%, #C07CFF 100%);  
+  border-radius: 15px;       
+  padding: 10px;  
+}
+
+.flip-card-inner3 {
+  position: relative; 
+  width: 100%; 
+  height: 100%;
+  transition: transform 0.6s; 
+  transform-style: preserve-3d;
+}
+.flip-card3:hover .flip-card-inner {
+  transform: rotateY(180deg); 
+  cursor: pointer;
+}
+.flip-card-front3, .flip-card-back3 {
+  position: absolute; 
+  width: 100%; 
+  height: 100%;
+  backface-visibility: hidden; 
+  border-radius: 10px;
+}
+.flip-card-front3 img { 
+  width: 100%; 
+  height: 100%; 
+}
+.flip-card-back3 {
+  background: linear-gradient(135deg, #6A0DFF 0%, #8F3CFF 45%, #C07CFF 100%);
+  color: white;
+  display: flex; 
+  justify-content: center; 
+  align-items: center;
+  transform: rotateY(180deg);
+}
+.flip-card-back3 a { 
+  color: white; 
+  text-decoration: none; 
+}
+.flip-card-back3 a:hover { 
+  text-decoration: underline; 
+}
+
+
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); 
+  gap: 10px;   
+  padding: 20px;
+  justify-items: center;
+}
+
+.flip-card4 {
+  width: 110px; 
+  height: 140px;
+  perspective: 1000px;
+ background: linear-gradient(135deg, #A47CFF 0%, #7DF0FF 40%, #58A5FF 100%);
+  border-radius: 15px;       
+  padding: 10px;  
+}
+
+.flip-card-inner4 {
+  position: relative; 
+  width: 100%; 
+  height: 100%;
+  transition: transform 0.6s; 
+  transform-style: preserve-3d;
+}
+.flip-card4:hover .flip-card-inner {
+  transform: rotateY(180deg); 
+  cursor: pointer;
+}
+.flip-card-front4, .flip-card-back4 {
+  position: absolute; 
+  width: 100%; 
+  height: 100%;
+  backface-visibility: hidden; 
+  border-radius: 10px;
+}
+.flip-card-front4 img { 
+  width: 100%; 
+  height: 100%; 
+}
+.flip-card-back4 {
+  background: linear-gradient(135deg, #8A5CFF 0%, #00E5FF 45%, #4A90E2 100%); 
+  color: white;
+  display: flex; 
+  justify-content: center; 
+  align-items: center;
+  transform: rotateY(180deg);
+}
+.flip-card-back4 a { 
+  color: white; 
+  text-decoration: none; 
+}
+.flip-card-back4 a:hover { 
+  text-decoration: underline; 
+}
+
+
+
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); 
+  gap: 10px;   
+  padding: 20px;
+  justify-items: center;
+}
+
+.flip-card5 {
+  width: 110px; 
+  height: 140px;
+  perspective: 1000px;
+  background: linear-gradient(135deg, #FFD700 0%, #FFB300 45%, #FFE680 100%);
+  border-radius: 15px;       
+  padding: 10px;  
+}
+
+.flip-card-inner5 {
+  position: relative; 
+  width: 100%; 
+  height: 100%;
+  transition: transform 0.6s; 
+  transform-style: preserve-3d;
+}
+.flip-card5:hover .flip-card-inner {
+  transform: rotateY(180deg); 
+  cursor: pointer;
+}
+.flip-card-front5, .flip-card-back5 {
+  position: absolute; 
+  width: 100%; 
+  height: 100%;
+  backface-visibility: hidden; 
+  border-radius: 10px;
+}
+.flip-card-front5 img { 
+  width: 100%; 
+  height: 100%; 
+}
+.flip-card-back5 {
+  background: linear-gradient(135deg, #FFD700 0%, #FFB300 45%, #FFE680 100%); 
+  color: white;
+  display: flex; 
+  justify-content: center; 
+  align-items: center;
+  transform: rotateY(180deg);
+}
+.flip-card-back5 a { 
+  color: white; 
+  text-decoration: none; 
+}
+.flip-card-back5 a:hover { 
+  text-decoration: underline; 
+}
+
+
+
+
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); 
+  gap: 10px;   
+  padding: 20px;
+  justify-items: center;
+}
+
+.flip-card6 {
+  width: 110px; 
+  height: 140px;
+  perspective: 1000px;
+  background: linear-gradient(135deg, #C13CFF, #FF4DF3, #9B3AFF);
+  border-radius: 15px;       
+  padding: 10px;  
+}
+
+.flip-card-inner6 {
+  position: relative; 
+  width: 100%; 
+  height: 100%;
+  transition: transform 0.6s; 
+  transform-style: preserve-3d;
+}
+.flip-card6:hover .flip-card-inner {
+  transform: rotateY(180deg); 
+  cursor: pointer;
+}
+.flip-card-front6, .flip-card-back6 {
+  position: absolute; 
+  width: 100%; 
+  height: 100%;
+  backface-visibility: hidden; 
+  border-radius: 10px;
+}
+.flip-card-front6 img { 
+  width: 100%; 
+  height: 100%; 
+}
+.flip-card-back6 {
+  background: linear-gradient(135deg, #C13CFF, #FF4DF3, #9B3AFF); 
+  color: white;
+  display: flex; 
+  justify-content: center; 
+  align-items: center;
+  transform: rotateY(180deg);
+}
+.flip-card-back6 a { 
+  color: white; 
+  text-decoration: none; 
+}
+.flip-card-back6 a:hover { 
+  text-decoration: underline; 
+}
+
+
+
+
+
+
+
+.card-container2 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;   
+  padding: 20px;
+  justify-items: center;
+}
+.card-container2 img {
+  width: 70px; /* optional: Größe der Bilder */
+}
+
+
+
+.tt { position:relative; }
+.tt span {
+  display:none;
+  position:absolute;
+  bottom:120%;
+  left:50%;
+  transform:translateX(-50%);
+  background:#222;
+  color:#fff;
+  padding:3px 8px;
+  border-radius:5px;
+  white-space:nowrap;
+}
+.tt:hover span { display:block; }
